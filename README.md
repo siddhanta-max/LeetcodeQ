@@ -88,12 +88,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0268-missing-number) |
+| [0483-smallest-good-base](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0483-smallest-good-base) |
 ## Binary Search
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0268-missing-number](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0300-longest-increasing-subsequence) |
+| [0483-smallest-good-base](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0483-smallest-good-base) |
 ## Bit Manipulation
 |  |
 | ------- |
