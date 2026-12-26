@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0322-coin-change) |
+| [1143-longest-common-subsequence](https://github.com/siddhanta-max/LeetcodeQ/tree/master/1143-longest-common-subsequence) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/siddhanta-max/LeetcodeQ/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 ## String
 |  |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0242-valid-anagram](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0387-first-unique-character-in-a-string) |
+| [1143-longest-common-subsequence](https://github.com/siddhanta-max/LeetcodeQ/tree/master/1143-longest-common-subsequence) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/siddhanta-max/LeetcodeQ/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 ## Greedy
 |  |
@@ -196,4 +198,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0300-longest-increasing-subsequence) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/siddhanta-max/LeetcodeQ/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
