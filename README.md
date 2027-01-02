@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0053-maximum-subarray](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0075-sort-colors) |
 | [0152-maximum-product-subarray](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0189-rotate-array) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0242-valid-anagram) |
@@ -119,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0075-sort-colors](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0141-linked-list-cycle) |
 | [0189-rotate-array](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0189-rotate-array) |
 ## String Matching
@@ -185,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0075-sort-colors) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -209,4 +213,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/siddhanta-max/LeetcodeQ/tree/master/1143-longest-common-subsequence) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/siddhanta-max/LeetcodeQ/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
